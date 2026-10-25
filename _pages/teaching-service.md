@@ -19,11 +19,11 @@ author_profile: true
 
 <h3 class="service-category">Conference Area Chair</h3>
 <ul class="service-list">
-  <li class="service-item"><span class="service-venue">ACL Rolling Review</span><span class="service-years">2024</span></li>
-  <li class="service-item"><span class="service-venue">COLM</span><span class="service-years">2024–2025</span></li>
-  <li class="service-item"><span class="service-venue">ICML</span><span class="service-years">2024–2026</span></li>
-  <li class="service-item"><span class="service-venue">ICLR</span><span class="service-years">2025–2026</span></li>
-  <li class="service-item"><span class="service-venue">NeurIPS</span><span class="service-years">2024–2025</span></li>
+  <li class="service-item"><span class="service-venue">ACL Rolling Review</span><span class="service-years">2024-2026</span></li>
+  <li class="service-item"><span class="service-venue">COLM</span><span class="service-years">2024–2026</span></li>
+  <li class="service-item"><span class="service-venue">ICML</span><span class="service-years">2024–2027</span></li>
+  <li class="service-item"><span class="service-venue">ICLR</span><span class="service-years">2025–2027</span></li>
+  <li class="service-item"><span class="service-venue">NeurIPS</span><span class="service-years">2024–2026</span></li>
 </ul>
 
 <h3 class="service-category">Journal Action Editor</h3>

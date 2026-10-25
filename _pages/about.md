@@ -20,6 +20,7 @@ I am a tenure-track Assistant Professor in the Department of Computer Science at
 <h3 class="pub-subhead">Post-Training: Aligning and Enhancing LLMs</h3>
 <p class="section-desc">My recent work designs better post-training algorithms to improve reasoning, truthfulness, preference alignment, and model-based evaluation.</p>
 <ul class="pub-list">
+  <li class="pub-item"><span class="badge">NeurIPS 2026</span> <a href="https://weizhepei.com/">Wei</a> <em>et al.</em> <strong><a href="https://arxiv.org/abs/2605.21468">You Only Need Minimal RLVR Training: Extrapolating LLMs via Rank-1 Trajectories</a></strong></li>
   <li class="pub-item"><span class="badge">ICML 2026</span> <a href="https://weizhepei.com/">Wei</a> <em>et al.</em> <strong><a href="https://arxiv.org/abs/2509.25760">TruthRL: Incentivizing Truthful LLMs via Reinforcement Learning</a></strong></li>
   <li class="pub-item"><span class="badge">NeurIPS 2025</span> <a href="https://zhuxinyu.top/">Zhu</a> <em>et al.</em> <strong><a href="https://arxiv.org/abs/2506.01347">The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning</a></strong></li>
   <li class="pub-item"><span class="badge">arXiv 2025</span> <a href="https://wlchen0206.github.io/">Chen</a> <em>et al.</em> <strong><a href="https://arxiv.org/abs/2504.03846">Do LLM Evaluators Prefer Themselves for a Reason?</a></strong></li>
@@ -47,6 +48,7 @@ I am a tenure-track Assistant Professor in the Department of Computer Science at
 <h2 class="pub-subhead" style="border-left:none; padding-left:0; font-size:1.9em;">News</h2>
 <ul class="news-list">
   <li class="news-item"><span class="news-date">2026 Service</span><span class="news-content">Area Chair: <strong>ICLR, ICML, COLM, NeurIPS</strong>. Action Editor: <strong>TMLR</strong>.</span></li>
+  <li class="news-item"><span class="news-date">2026.09</span><span class="news-content">Two papers on Minimal RLVR Training (<a href="https://arxiv.org/abs/2605.21468">RELEX</a>) and Self-Play for Open-Ended Generation (<a href="https://arxiv.org/abs/2605.09959">G-Zero</a>) accepted to <strong>NeurIPS 2026</strong>!</span></li>
   <li class="news-item"><span class="news-date">2026.08</span><span class="news-content">One paper on Efficient LLM Search Agents (<a href="https://arxiv.org/abs/2512.16883">AdaSearch</a>) accepted to <strong>EMNLP 2026</strong>!</span></li>
   <li class="news-item"><span class="news-date">2026.05</span><span class="news-content">Honored to receive the <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2541536">NSF CAREER Award</a>.</span></li>
   <li class="news-item"><span class="news-date">2026.04</span><span class="news-content">Three papers on LLM Inference-Time Scaling (<a href="https://arxiv.org/abs/2602.13517">Deep Thinking Tokens</a>), Truthful RL Training for LLMs (<a href="https://arxiv.org/abs/2509.25760">TruthRL</a>) and LLMs for Folklore Lemma Generation (<a href="https://arxiv.org/abs/2602.02561">MathlibLemma</a>) accepted to <strong>ICML 2026</strong>!</span></li>
@@ -55,7 +57,6 @@ I am a tenure-track Assistant Professor in the Department of Computer Science at
   <li class="news-item"><span class="news-date">2026.01</span><span class="news-content">Honored to be selected for the <a href="https://aaai.org/conference/aaai/aaai-26/new-faculty-highlights-program/">AAAI New Faculty Highlights</a> program.</span></li>
   <li class="news-item"><span class="news-date">2025.11</span><span class="news-content">Honored to receive an <a href="https://www.amazon.science/research-areas/latest-news/63-amazon-research-award-recipients-announced-spring-2025">Amazon Research Award</a> in AI for Information Security.</span></li>
   <li class="news-item"><span class="news-date">2025.09</span><span class="news-content">Two papers on Negative Sample Reinforcement for LLM Reasoning (<a href="https://arxiv.org/abs/2506.01347">NSR</a>) and Efficient LLM Reasoning Transfer (<a href="https://arxiv.org/abs/2506.15710">RAST</a>) accepted to <strong>NeurIPS 2025</strong>!</span></li>
-  <li class="news-item"><span class="news-date">2025.05</span><span class="news-content">Two papers on Accelerating LLM Decoding (<a href="https://arxiv.org/abs/2506.03700">AdaDecode</a>) and Retrieval-Inspired Preference Alignment (<a href="https://arxiv.org/abs/2502.03699">LarPO</a>) accepted to <strong>ICML 2025</strong>!</span></li>
 </ul>
 
 <h2 class="pub-subhead" style="border-left:none; padding-left:0; font-size:1.9em;">Education</h2>

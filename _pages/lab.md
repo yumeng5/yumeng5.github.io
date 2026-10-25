@@ -66,7 +66,7 @@ author_profile: true
 
 <div class="students-grid">
 	<div class="student-card">
-		<a href="https://www.cs.virginia.edu/~tqf5qb/" target="_blank" rel="noopener">
+		<a href="https://weizhepei.com/" target="_blank" rel="noopener">
 			<img src="{{ base_path }}/images/Zhepei_Wei.png" alt="Headshot of Zhepei Wei" loading="lazy" />
 			<div class="name">Zhepei Wei</div>
 			<div class="meta">2023 Fall – Present</div>
