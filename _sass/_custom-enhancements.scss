@@ -490,8 +490,15 @@ blockquote {
 /* Full publication list authors and meta blocks for cv page consistency */
 .pub-authors { display:block; margin:0.2em 0 0.15em; font-size:$type-size-7; color:$muted-text-color; line-height:1.4; }
 .pub-meta { display:block; font-size:$type-size-7; color:$muted-text-color; margin-top:0.1em; }
-.pub-year-heading { border-left:none; padding-left:0; font-size:1.6em; margin:2.5em 0 1em; font-weight:600; }
-.pub-year-heading:first-of-type { margin-top:1.25em; }
+.pub-year-heading, .section-heading { border-left:none; padding-left:0; font-size:1.6em; margin:2.5em 0 1em; font-weight:600; }
+.pub-year-heading:first-of-type, .section-heading:first-of-type { margin-top:1.25em; }
+
+/* Section headings: only the page title keeps a full-width rule; sections are set apart by size and spacing */
+.section-heading, .pub-year-heading, .service-main, .page__content h2 { border-bottom: none; padding-bottom: 0; }
+.section-heading::after, .pub-year-heading::after, .service-main::after, .page__content h2::after { content: none; }
+
+/* A second page-level title on the same page (e.g., Teaching / Academic Service) */
+.page__title.page__title--next { margin-top: 2.5em; }
 
 /* Responsive adjustments */
 @include breakpoint($small) {

@@ -1,7 +1,7 @@
 ---
 layout: archive
 permalink: /lab/
-title: "PhD Students"
+title: "Lab"
 author_profile: true
 ---
 
@@ -62,33 +62,64 @@ author_profile: true
 	.ack-item a:hover .ack-name, .ack-item a:focus .ack-name, .ack-item a:active .ack-name { text-decoration: underline; text-underline-offset: 2px; background-color: #f5f9ff; }
 	.ack-item a:hover .ack-dates, .ack-item a:focus .ack-dates, .ack-item a:active .ack-dates { text-decoration: none !important; border-bottom: 0 !important; }
 	.ack-item:hover { background: #f5f9ff; border-color: #e1e7ff; }
+
+	/* Compact member rows (interns, alumni) */
+	.people-list { list-style: none; padding: 0; margin: 0.4rem 0 0; border-top: 1px solid #eef0f2; }
+	.people-list li { display: grid; grid-template-columns: 15% 1fr auto; gap: 2px 12px; align-items: baseline; padding: 8px 4px; margin: 0; border-bottom: 1px solid #eef0f2; font-size: 0.9rem; }
+	.people-list .p-name { font-weight: 600; }
+	.people-list .p-role, .people-list .p-right { color: #6b7280; font-size: 0.85rem; }
+	.people-list .p-dates { font-variant-numeric: tabular-nums; white-space: nowrap; }
+	.people-list .p-right { text-align: right; white-space: nowrap; }
+	.people-list .p-now::before { content: "\2192\00a0"; color: #9ca3af; }
+	@media (max-width: 640px) {
+		.people-list li { grid-template-columns: 1fr; }
+		.people-list .p-right { text-align: left; white-space: normal; }
+	}
 </style>
 
+<!-- Placeholders in [brackets] are to be filled in. -->
+<h2 class="section-heading">Current Members</h2>
+<h3 class="pub-subhead">PhD Students</h3>
 <div class="students-grid">
 	<div class="student-card">
 		<a href="https://weizhepei.com/" target="_blank" rel="noopener">
 			<img src="{{ base_path }}/images/Zhepei_Wei.png" alt="Headshot of Zhepei Wei" loading="lazy" />
 			<div class="name">Zhepei Wei</div>
-			<div class="meta">2023 Fall – Present</div>
+			<div class="meta">2023 – Present</div>
 		</a>
 	</div>
 	<div class="student-card">
 		<a href="https://wlchen0206.github.io/" target="_blank" rel="noopener">
 			<img class="offset" src="{{ base_path }}/images/Wei-Lin_Chen.jpg" alt="Headshot of Wei-Lin Chen" loading="lazy" />
 			<div class="name">Wei-Lin Chen</div>
-			<div class="meta">2024 Fall – Present</div>
+			<div class="meta">2024 – Present</div>
 		</a>
 	</div>
 	<div class="student-card">
 		<a href="https://zhuxinyu.top/" target="_blank" rel="noopener">
 			<img src="{{ base_path }}/images/Xinyu_Zhu.png" alt="Headshot of Xinyu Zhu" loading="lazy" />
 			<div class="name">Xinyu Zhu</div>
-			<div class="meta">2024 Fall – Present</div>
+			<div class="meta">2024 – Present</div>
 		</a>
 	</div>
 </div>
 
-<h2 class="pub-subhead" style="border-left:none; padding-left:0; font-size:1.9em;">Acknowledgements</h2>
+<h3 class="pub-subhead">Research Interns</h3>
+<ul class="people-list current">
+	<li><a class="p-name" href="https://prongcan.github.io/" target="_blank" rel="noopener">Rongcan Pei</a><span class="p-role p-dates">2026 – Present</span></li>
+	<li><a class="p-name" href="https://scholar.google.com/citations?user=UjNL76YAAAAJ" target="_blank" rel="noopener">Tingyu Li</a><span class="p-role p-dates">2026 – Present</span></li>
+</ul>
+
+<h2 class="section-heading">Alumni</h2>
+<ul class="people-list alumni">
+	<li><a class="p-name" href="https://hank0316.github.io/" target="_blank" rel="noopener">Tzu-Han Lin</a><span class="p-role">Master&#39;s research intern · <span class="p-dates">2025 – 2026</span></span><span class="p-right p-now">Ph.D. student, UCLA</span></li>
+	<li><a class="p-name" href="https://timxsy.com/" target="_blank" rel="noopener">Shuyao Xu</a><span class="p-role">Undergraduate research intern · <span class="p-dates">2025 – 2026</span></span><span class="p-right p-now">M.S. student, Stanford University</span></li>
+	<li><a class="p-name" href="https://yiding-w.github.io/" target="_blank" rel="noopener">Yiding Wang</a><span class="p-role">Undergraduate research intern · <span class="p-dates">2025 – 2026</span></span><span class="p-right p-now">Ph.D. student, Peking University</span></li>
+	<li><a class="p-name" href="https://www.linkedin.com/in/charlie-meyer-loves-you/" target="_blank" rel="noopener">Charlie Meyer</a><span class="p-role">Undergraduate research intern · <span class="p-dates">2025 – 2026</span></span><span class="p-right p-now">Cognition</span></li>
+	<li><a class="p-name" href="https://sjy8460.github.io/" target="_blank" rel="noopener">Shangjian Yin</a><span class="p-role">Undergraduate research intern · <span class="p-dates">2024 – 2025</span></span><span class="p-right p-now">Ph.D. student, UC Riverside</span></li>
+</ul>
+
+<h2 class="section-heading">Acknowledgements</h2>
 <p>We are grateful for the generous support of the following organizations, whose contributions make our research possible:</p>
 <ul class="ack-entries">
 	<li class="ack-item">

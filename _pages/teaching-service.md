@@ -15,7 +15,7 @@ author_profile: true
   <li class="teach-item"><span class="badge">Spring 2024</span><strong><a href="https://yumeng5.github.io/teaching/2024-spring-cs6501">CS 6501 Natural Language Processing</a></strong></li>
 </ul>
 
-<h2 class="service-main">Academic Service</h2>
+<h1 class="page__title page__title--next">Academic Service</h1>
 
 <h3 class="service-category">Conference Area Chair</h3>
 <ul class="service-list">

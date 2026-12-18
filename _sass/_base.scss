@@ -46,7 +46,7 @@ h1 {
 }
 
 h2 {
-  font-size: $type-size-2;
+  font-size: 1.6em; // one step below the page title ($type-size-2)
   font-weight: 600;
   margin-top: 3em;
   margin-bottom: 1.25em;
